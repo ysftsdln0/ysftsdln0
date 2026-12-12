@@ -25,8 +25,8 @@
 |                                                   |   |  9:41                     |
 |  $ ./stats                                        |   |                           |
 |  24 public repos, 12 followers                    |   |  <a href="https://ysftsdln.com">ysftsdln.com</a>             |
-|  3,747 contributions in the last year             |   |  personal site            |
-|  active on 135 of the last 370 days               |   |                           |
+|  3,901 contributions in the last year             |   |  personal site            |
+|  active on 136 of the last 371 days               |   |                           |
 |                                                   |   |  <a href="https://understudy.ysftsdln.com">understudy.ysftsdln.com</a>  |
 |  $ ./activity --weeks 24                          |   |  synthetic user testing   |
 |  # . . . . . . + # . . . + . . . : . @ . @ @ # @  |   |  for Türkiye, in R&amp;D      |
@@ -35,7 +35,7 @@
 |  . . . . . . # # . @ . . # . : + @ # . . @ + @ @  |   |  ESOGÜ math and CS        |
 |  . . + . . # # # . : : . . . . . @ . . . # + @ @  |   |  student club             |
 |  + . # # : @ # # . . . . . : + . + . @ . . @ @ #  |   |                           |
-|  + . # . # + # . . . . . . . . @ : + . # @ @ +    |   |  <a href="https://twitter.com/ysftsdln">x.com/ysftsdln</a>           |
+|  + . # . # + # . . . . . . . . @ : + . # @ @ + @  |   |  <a href="https://twitter.com/ysftsdln">x.com/ysftsdln</a>           |
 |  . none  : 1-4  + 5-14  # 15-39  @ 40+            |   |                           |
 |  $ _                                              |   |          ________         |
 '---------------------------------------------------'   '---------------------------'
