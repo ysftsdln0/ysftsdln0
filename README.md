@@ -25,14 +25,14 @@
 |                                                   |   |  9:41                     |
 |  $ ./stats                                        |   |                           |
 |  24 public repos, 13 followers                    |   |  <a href="https://ysftsdln.com">ysftsdln.com</a>             |
-|  4,167 contributions in the last year             |   |  personal site            |
-|  active on 138 of the last 367 days               |   |                           |
+|  4,168 contributions in the last year             |   |  personal site            |
+|  active on 139 of the last 368 days               |   |                           |
 |                                                   |   |  <a href="https://understudy.ysftsdln.com">understudy.ysftsdln.com</a>  |
 |  $ ./activity --weeks 24                          |   |  synthetic user testing   |
 |  . . . . . . + # . . . + . . . : . @ . @ @ # @ @  |   |  for Türkiye, in R&amp;D      |
 |  . . # + . # + . . . . : . . . + # . . . # : @ +  |   |                           |
 |  . . . . . + @ # . . . . . . # # @ . . + @ @ @ :  |   |  <a href="https://macsclub.com.tr">macsclub.com.tr</a>          |
-|  . . . . . # # . @ . . # . : + @ # . . @ + @ @    |   |  ESOGÜ math and CS        |
+|  . . . . . # # . @ . . # . : + @ # . . @ + @ @ :  |   |  ESOGÜ math and CS        |
 |  . + . . # # # . : : . . . . . @ . . . # + @ @    |   |  student club             |
 |  . # # : @ # # . . . . . : + . + . @ . . @ @ #    |   |                           |
 |  . # . # + # . . . . . . . . @ : + . # @ @ + @    |   |  <a href="https://twitter.com/ysftsdln">x.com/ysftsdln</a>           |
