@@ -24,9 +24,9 @@
 |  Lumen, an AI document editor                     |   |            ====           |
 |                                                   |   |  9:41                     |
 |  $ ./stats                                        |   |                           |
-|  24 public repos, 14 followers                    |   |  <a href="https://ysftsdln.com">ysftsdln.com</a>             |
-|  4,953 contributions in the last year             |   |  personal site            |
-|  active on 145 of the last 370 days               |   |                           |
+|  24 public repos, 15 followers                    |   |  <a href="https://ysftsdln.com">ysftsdln.com</a>             |
+|  4,955 contributions in the last year             |   |  personal site            |
+|  active on 146 of the last 371 days               |   |                           |
 |                                                   |   |  <a href="https://understudy.ysftsdln.com">understudy.ysftsdln.com</a>  |
 |  $ ./activity --weeks 24                          |   |  synthetic user testing   |
 |  . . . . . + # . . . + . . . : . @ . @ @ # @ @ @  |   |  for Türkiye, in R&amp;D      |
@@ -35,7 +35,7 @@
 |  . . . . # # . @ . . # . : + @ # . . @ + @ @ @ #  |   |  ESOGÜ math and CS        |
 |  + . . # # # . : : . . . . . @ . . . # + @ @ @ +  |   |  student club             |
 |  # # : @ # # . . . . . : + . + . @ . . @ @ # @ :  |   |                           |
-|  # . # + # . . . . . . . . @ : + . # @ @ + @ @    |   |  <a href="https://twitter.com/ysftsdln">x.com/ysftsdln</a>           |
+|  # . # + # . . . . . . . . @ : + . # @ @ + @ @ :  |   |  <a href="https://twitter.com/ysftsdln">x.com/ysftsdln</a>           |
 |  . none  : 1-4  + 5-14  # 15-39  @ 40+            |   |                           |
 |  $ _                                              |   |          ________         |
 '---------------------------------------------------'   '---------------------------'
